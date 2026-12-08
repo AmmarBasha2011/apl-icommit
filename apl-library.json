@@ -1,0 +1,20 @@
+{
+  "name": "icommit",
+  "package": "icommit",
+  "version": "1.0.0",
+  "title": "مكتبة icommit — مكتبة app للغة APL للغة APL",
+  "description": "مكتبة app للغة APL. كلمات عربية للغة APL تلف حزمة app.",
+  "entry": "icommit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "icommit"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "icommit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-icommit"
+}
